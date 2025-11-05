@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "575217967736",
+    "project_id": "jobs-m9oiik",
+    "storage_bucket": "jobs-m9oiik.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575217967736:android:5ad5650e164d863b23c38d",
+        "android_client_info": {
+          "package_name": "com.mycompany.CounterApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "575217967736-ho62a5jk8la871p93uljafvstr7ms3s2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG95PfLJQvaCJv9-YsGEvrUiwJfMHMtoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "575217967736-ho62a5jk8la871p93uljafvstr7ms3s2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "575217967736-n1du4osti7prp75pk264lthqmibq5v4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.CounterApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575217967736:android:79219e9d62b04e8123c38d",
+        "android_client_info": {
+          "package_name": "com.prime.empregamaistaquara"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "575217967736-frfvk91pilgnqjlgulr2rm5knqnv8qdd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prime.empregamaistaquara",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "575217967736-ho62a5jk8la871p93uljafvstr7ms3s2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG95PfLJQvaCJv9-YsGEvrUiwJfMHMtoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "575217967736-ho62a5jk8la871p93uljafvstr7ms3s2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "575217967736-n1du4osti7prp75pk264lthqmibq5v4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.CounterApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
